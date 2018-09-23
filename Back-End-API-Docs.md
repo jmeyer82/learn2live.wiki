@@ -1,0 +1,13 @@
+#API
+
+CRUD / REST compliant
+
+Index of all users:
+
+ - https://rails5-api-mode-mirv.c9users.io/users
+
+Search API of users:   wildcard enabled
+
+ - https://rails5-api-mode-mirv.c9users.io/users 
+ - Send param named `match_target` with what you finding
+ - Send param named `by_field`
